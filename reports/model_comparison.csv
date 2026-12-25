@@ -1,0 +1,5 @@
+model,cv_macro_f1
+Logistic Regression,0.9694450280112046
+Naive Bayes,0.9356489301748588
+Linear SVM,0.9820829442888268
+Random Forest,0.9538360386889799

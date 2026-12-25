@@ -1,0 +1,52 @@
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local database
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Datasets
+data/
+datasets/
+*.geojson
+
+# Trained ML models
+models/
+*.joblib
+*.pkl
+
+# Archives
+*.zip
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# IDE settings
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
